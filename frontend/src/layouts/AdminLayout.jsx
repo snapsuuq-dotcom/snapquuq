@@ -4,6 +4,7 @@ import {
   LayoutDashboard, 
   Package, 
   PlusCircle, 
+  List,
   LogOut,
   Menu,
   X
@@ -25,7 +26,8 @@ const AdminLayout = () => {
   const menuItems = [
     { path: '/admin/dashboard', icon: LayoutDashboard, label: 'Dashboard' },
     { path: '/admin/cargo', icon: Package, label: 'Cargo List' },
-    { path: '/admin/add-cargo', icon: PlusCircle, label: 'Add Cargo' }
+    { path: '/admin/add-cargo', icon: PlusCircle, label: 'Add Cargo' },
+    { path: '/admin/tracking-categories', icon: List, label: 'Tracking Categories' }
   ];
 
   const isActive = (path) => location.pathname === path;
